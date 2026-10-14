@@ -1,3 +1,0 @@
-# Specs
-
-- [[Spec - skill test]]
